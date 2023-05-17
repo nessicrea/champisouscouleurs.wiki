@@ -9,5 +9,13 @@ L'ajout de la betterave a la pleurote (4 tests)
 * Injecter le jus dans les premières pousses du champignon 
 * Imbibé le carton dans le jus de betterave pour la pousse
 
+Par la suite,
 
+Lorsque mon champi sera assez développé j'aimerais le sortir de son sac et l'envelopper de tissus pour le présenter, je ne présente pas mon champi avec un moule j'aimerais quelque chose de moins "conforme".
+
+* Je vais récupérer un tissu en magasin de seconde main puis je vais aussi le coloré naturellement à l’aide de végétaux (fleurs, plantes vertes, jus de betterave et épinards, etc.) 
+
+Voici un croquis (temporaire) de mon projet final :)
+
+![IMG_0241](https://github.com/nessicrea/champisouscouleurs/assets/133129247/2e4c99c7-15ad-4743-821e-a081dd598967)
 

@@ -17,5 +17,6 @@ Lorsque mon champi sera assez développé j'aimerais le sortir de son sac et l'e
 
 Voici un croquis (temporaire) de mon projet final :)
 
-![IMG_0241](https://github.com/nessicrea/champisouscouleurs/assets/133129247/2e4c99c7-15ad-4743-821e-a081dd598967)
+
+<img src="https://github.com/nessicrea/champisouscouleurs/assets/133129247/2e4c99c7-15ad-4743-821e-a081dd598967" width="50%" height="50%">
 
